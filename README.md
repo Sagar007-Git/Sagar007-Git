@@ -19,10 +19,22 @@ building    deal sheets and back-office flows on Salesforce
 
 ### `~/projects`
 
+<!--PRIVATE:start-->
 <pre>
-drwx------  private/                      all of my current work lives here
+drwx------  ats-commissions               approved time → gross profit → rep credit
+            6 commits · 1 PR · last push 01 Dec 2026
+drwx------  ats-backoffice                deal sheets, timesheets, invoicing, payroll
+            0 commits · 0 PRs · last push 14 Jul 2026
+drwx------  exec-dashboard                staffing KPIs in Apex + LWC
+            115 commits · 39 PRs · last push 27 Nov 2026
+drwx------  dedupe-archive                archive and restore merges to DynamoDB + S3
+            1 commit · 1 PR · last push 26 Nov 2026
+drwx------  activity-backup               Salesforce activity archiving in Apex
+            0 commits · 2 PRs · last push 01 Dec 2026
 
-<i># drwx------ = private. Happy to walk you through it.</i>
+<i># drwx------ = private. Activity: last 30 days, updated weekly.</i>
+<i># Happy to walk you through any of it.</i>
 </pre>
+<!--PRIVATE:end-->
 
 <sub><code>System.debug('thanks for stopping by');</code></sub>
