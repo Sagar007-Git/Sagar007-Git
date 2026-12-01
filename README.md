@@ -20,10 +20,7 @@ building    deal sheets and back-office flows on Salesforce
 ### `~/projects`
 
 <pre>
-drwxr-xr-x  <a href="https://github.com/Sagar007-Git/Resume-Builder">resume-builder</a>                LWC resume editor with Apex PDF export
-drwxr-xr-x  <a href="https://github.com/Sagar007-Git/Spring-Expense-Tracker-API">spring-expense-tracker-api</a>    Spring Boot REST API for expenses
-drwxr-xr-x  <a href="https://github.com/Sagar007-Git/Django-Class-Rescheduler-App">django-class-rescheduler-app</a>  Django app for class reschedule requests
-drwx------  private/                      most of my work lives here
+drwx------  private/                      all of my current work lives here
 
 <i># drwx------ = private. Happy to walk you through it.</i>
 </pre>
