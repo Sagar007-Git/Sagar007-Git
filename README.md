@@ -5,7 +5,7 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/sagar-patil-%F0%9F%A5%91-a253a1246">linkedin</a> &nbsp;/&nbsp;
+  <a href="https://www.linkedin.com/in/sagarplinkdn07">linkedin</a> &nbsp;/&nbsp;
   <a href="https://x.com/sagarptwt">x</a>
 </p>
 
